@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Internship & Resume Tips – Kartik Gander</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+      background: #f4f4f4;
+    }
+    header {
+      background: #007acc;
+      color: white;
+      padding: 20px 10px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #333;
+    }
+    nav button {
+      background: #333;
+      color: white;
+      border: none;
+      padding: 15px 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    nav button:hover {
+      background: #555;
+    }
+    .content {
+      display: none;
+      position: relative;
+      min-height: calc(100vh - 160px);
+      /* 160px approx header + nav + footer */
+      padding: 40px 20px;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #333;
+    }
+    .content.active {
+      display: block;
+    }
+    .overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255,255,255,0.85);
+      pointer-events: none;
+      z-index: 1;
+    }
+    .inner {
+      position: relative;
+      z-index: 2; /* above overlay */
+      max-width: 900px;
+      margin: auto;
+      color: #333;
+    }
+    .box {
+      background: white;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 25px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+    input[type="submit"] {
+      background: #007acc;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+    input[type="submit"]:hover {
+      background: #005f99;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+    .contact-photo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Internship & Resume Tips</h1>
+    <p>Your guide to landing internships & creating standout resumes</p>
+  </header>
+
+  <nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('internship')">Internship Tips</button>
+    <button onclick="showPage('resume')">Resume Tips</button>
+    <button onclick="showPage('about')">About</button>
+    <button onclick="showPage('contact')">Contact</button>
+  </nav>
+
+  <!-- Home Page -->
+  <div id="home" class="content active" style=" background-image: url('https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1400&q=80');">
+    <div class="overlay"></div>
+    <div class="inner">
+      <h2>Welcome!</h2>
+      <p>Welcome to “Internship & Resume Tips” — a website designed especially for students and fresh graduates who want to maximize their chances of getting meaningful internships and crafting strong resumes.</p>
+      <p>Here you will find strategies, sample templates, best practices, and actionable tips you can apply right away. Use the navigation above to explore each section.</p>
+      <div class="box">
+        <h3>Why This Website?</h3>
+        <ul>
+          <li>Many students struggle with applying to internships and building resumes.</li>
+          <li>This resource pulls together practical advice, real examples, and guidelines.</li>
+          <li>You can revisit anytime as you refine your applications and career planning.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Internship Tips Page -->
+  <div id="internship" class="content" style=" background-image: url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1470&q=80');">
+    <div class="overlay"></div>
+    <div class="inner">
+      <h2>Internship Tips</h2>
+      <div class="box">
+        <h3>Start Early & Research Thoroughly</h3>
+        <p>Internship application cycles often begin months ahead. Research companies, roles, and deadlines well in advance. Create a spreadsheet to track what you applied to, statuses, and follow-up dates.</p>
+      </div>
+      <div class="box">
+        <h3>Build a Portfolio & Projects</h3>
+        <p>Having side projects, open-source contributions, or a personal website demonstrates your skills better than just grades. Showcase quality over quantity.</p>
+      </div>
+      <div class="box">
+        <h3>Network & Use Referrals</h3>
+        <p>Connect with seniors, alumni, faculty, or on LinkedIn. A small referral or inside recommendation often boosts your chances significantly.</p>
+      </div>
+      <div class="box">
+        <h3>Customize Each Application</h3>
+        <p>Tailor your cover letter, resume sections, and skills to each role’s requirements. Generic applications tend to get filtered out early.</p>
+      </div>
+      <div class="box">
+        <h3>Prepare for Interviews</h3>
+        <p>Study common interview questions (both behavioral and technical). Do mock interviews, and brush up on algorithms, problem-solving, domain knowledge, and communication skills.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Tips Page -->
+  <div id="resume" class="content" style=" background-image: url('https://images.unsplash.com/photo-1486308510493-cb2697b4a7b9?auto=format&fit=crop&w=1470&q=80');">
+    <div class="overlay"></div>
+    <div class="inner">
+      <h2>Resume Tips & Sample</h2>
+      <div class="box">
+        <h3>Keep It Clear & Concise</h3>
+        <p>Your resume should be easy to read. Use consistent fonts, bullet points, and adequate spacing. Avoid clutter and excessive design elements.</p>
+      </div>
+      <div class="box">
+        <h3>Highlight Results & Metrics</h3>
+        <p>Whenever possible, quantify your achievements: e.g. “Increased website traffic by 30%,” “Reduced query time by 20ms,” etc.</p>
+      </div>
+      <div class="box">
+        <h3>Use Strong Action Words</h3>
+        <p>Start each bullet with verbs like “Developed,” “Led,” “Improved,” “Designed,” “Analyzed.” Avoid passive phrases like “was responsible for.”</p>
+      </div>
+      <div class="box">
+        <h3>Tailor Skills & Keywords</h3>
+        <p>Read the internship/job description carefully and include relevant keywords (tools, languages, soft skills) so that your resume passes filters/scanners.</p>
+      </div>
+
+      <h3>Sample Resume: Kartik Gander</h3>
+      <div class="box">
+        <p><strong>Name:</strong> Kartik Gander</p>
+        <p><strong>Email:</strong> kartikgander@example.com</p>
+        <p><strong>Phone:</strong> +91‑9876543210</p>
+        <p><strong>Objective:</strong> To secure an internship in software development, where I can apply my programming skills, learn new technologies, and contribute to team projects.</p>
+        <hr/>
+        <p><strong>Education</strong><br>
+        B.Tech in Computer Science (Current)<br>
+        XYZ Institute, Section F<br>
+        Enrollment No: 2024/19361<br>
+        Expected Graduation: 2028</p>
+        <p><strong>Skills</strong><br>
+        HTML, CSS, JavaScript | React basics | Python, C++ | Git & GitHub | SQL & basic database understanding</p>
+        <p><strong>Projects</strong><br>
+        • Portfolio Website (responsive) using HTML/CSS/JavaScript<br>
+        • To‑Do Application with filters, local storage<br>
+        • Data Analyzer: Python script to parse CSV & generate summary stats</p>
+        <p><strong>Certifications & Courses</strong><br>
+        • Web Development (Coursera)<br>
+        • Python Programming (Udemy)<br>
+        • Introduction to Data Structures & Algorithms (FreeCodeCamp)</p>
+        <p><strong>Achievements & Extracurriculars</strong><br>
+        • Member, Coding Club at XYZ Institute<br>
+        • Volunteer for <em>Computer Literacy Camp</em> at local school<br>
+        • Participated in Hackathon “XYZ Hack 2025”</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Page -->
+  <div id="about" class="content" style="background-image: url('https://www.executivecentre.com/_next/image/?url=https%3A%2F%2Fassets.executivecentre.com%2Fassets%2FBanner-Product-PrivateOffice.jpg&w=3840&q=75');">
+    <div class="overlay"></div>
+    <div class="inner">
+      <h2>About This Project</h2>
+      <div class="box">
+        <p>This web project is a requirement for my college assignment. My goal was to combine design, content, and interactivity to help students understand how to approach internships and resume creation.</p>
+        <p>I have included sample layouts, real‑world tips, and a mock resume to help others get started. Over time, I may expand this with downloadable templates, dark mode, animations, and more.</p>
+      </div>
+      <div class="box">
+        <h3>About Me</h3>
+        <p>My name is <strong>Kartik Gander</strong>. I am enrolled under <strong>Enrollment No: 2024/19361</strong>, Section F. I am currently pursuing B.Tech in Computer Science. This website is a reflection of my interest in helping peers in the career preparation journey.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Page -->
+  <div id="contact" class="content" style="background-image: url('bg-contact.jpg');">
+    <div class="overlay"></div>
+    <div class="inner">
+      <h2>Contact & Feedback</h2>
+      <div class="box">
+        <p>If you have suggestions, questions, or want to connect, feel free to reach out!</p>
+        <img src="kartik.jpg" alt="Photo of Kartik Gander" class="contact-photo" />
+        <p><strong>Name:</strong> Kartik Gander</p>
+        <p><strong>Section:</strong> F</p>
+        <p><strong>Enrollment No:</strong> 2024/19361</p>
+      </div>
+      <div class="box">
+        <form class="contact-form">
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" placeholder="Enter your name" required />
+
+          <label for="email">Your Email:</label>
+          <input type="email" id="email" placeholder="Enter your email" required />
+
+          <label for="message">Your Feedback / Message:</label>
+          <textarea id="message" rows="6" placeholder="Write your message or feedback here..." required></textarea>
+
+          <input type="submit" value="Send Feedback" />
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Kartik Gander. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function showPage(pageId) {
+      const pages = document.querySelectorAll(".content");
+      pages.forEach(p => {
+        p.classList.remove("active");
+      });
+      document.getElementById(pageId).classList.add("active");
+    }
+
+    // Form submission handler
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.querySelector(".contact-form");
+      form.addEventListener("submit", function(e) {
+        e.preventDefault();
+        alert("Thank you for your message! I will respond soon.");
+        form.reset();
+      });
+    });
+  </script>
+</body>
+</html>
